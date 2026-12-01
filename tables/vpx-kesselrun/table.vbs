@@ -49,7 +49,7 @@ Const ExtraBallScore = 4000		'ExtraBall	off,2000,4000,8000 (off = 999999), 2nd E
 
 Const ShowHighScore = 1			'Enable Highscore Feature
 Const ResetHighScore = 0		'Delete Highscore - remove again after Reset
-Const FreePlay = 0				'FreePlay	
+Const FreePlay = 1				'FreePlay	
 
 Const ReverseRodKeys = 0		'switch Flipper and MagnaSave keys
 Const DoubleTap = 0				'use this if You have no MagnaSave buttons, a double tap on the Flipper buttons will activate the down movement
