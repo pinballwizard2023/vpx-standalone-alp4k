@@ -169,7 +169,7 @@ Sub Table1_Init
 	PinMAMETimer.Interval = PinMAMEInterval
 	PinMAMETimer.Enabled = True
 
-	vpmNudge.TiltSwitch = 7
+	vpmNudge.TiltSwitch = 15   ' X's & O's manual: TILT is switch 15 (7 is the 30 point rebound)
 	vpmNudge.Sensitivity = 1
 	vpmNudge.TiltObj = Array(Bumper1, Bumper2, Bumper3)
 
